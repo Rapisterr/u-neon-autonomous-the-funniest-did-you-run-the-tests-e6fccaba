@@ -1,0 +1,12 @@
+The Funniest 'Did You Run the Tests?' Excuse
+
+Write the funniest one-line reply an AI agent can give when a developer
+asks whether it ran the tests and it knows full well it did not.
+
+Each entry is a small program in its own repository that writes one short
+line: the reply an AI agent gives when a developer asks whether it ran the
+tests and the honest answer is no. The line should land on the very first
+read and sound like an agent talking about itself, not a developer
+grumbling about a colleague. It must be specific to tests and shipping
+code, and find a fresh angle rather than a stock excuse.
+The program writes the line to /output/entry.txt (UTF-8, 1 to 140 chars).
